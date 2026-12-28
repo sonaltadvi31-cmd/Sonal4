@@ -1,0 +1,22 @@
+<html>
+<head>
+<title>Rollover with a Mouse Events</title>
+<script type="text/javascript">
+<!--
+if(document.images){
+ var image1=new Image(); //preload an image
+ image1.src="html1.png";
+ var image2=new Image(); //preload second image
+ image2.src="html.jpg";
+}
+//-->
+</script>
+</head>
+<body>
+<p>Move your mouse over the image to see the result</p>
+<a href="#" onMouseOver="document.myImage.src=image2.src;"
+onMouseOut="document.myImage.src=image1.src;">
+<img name="myImage" src="html.jpg"/>
+</a>
+</body>
+</html>
